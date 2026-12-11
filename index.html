@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Globrasilação</title>
+    
+    <!-- CSS do Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- O seu arquivo CSS separado -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="menu-topo">
+        <div class="headerCima">
+            <h1 class="titulo">Globrasilação</h1>
+            <img src="img/senaclogo.png" alt="">
+        </div>
+        <div class="headerBaixo">
+            <button id="btn-importacao" class="ativo" onclick="mostrarComercial()">Contribuição Comercial</button>
+            <button id="btn-imigracao" onclick="mostrarCultural()">Contribuição Cultural</button>
+            <button id="btn-porcentagem" onclick="mostrarMetodologico()">Contribuição Metodologica</button>
+        </div>
+    </div>
+
+    <div id="mapa"></div>
+
+    <!-- Minijanela (Modal) Global -->
+    <div id="modal-overlay" onclick="fecharModalFora(event)">
+        <div id="modal-janela">
+            <div id="modal-cabecalho">
+                <h2 id="modal-titulo">País</h2>
+                <button id="modal-fechar" onclick="fecharModal()">✕</button>
+            </div>
+            <div id="modal-conteudo"></div>
+        </div>
+    </div>
+
+    <!-- JS do Leaflet -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- O seu arquivo JavaScript separado -->
+    <script src="script.js"></script>
+</body>
+</html>
