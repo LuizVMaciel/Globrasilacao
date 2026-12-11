@@ -109,7 +109,6 @@ button {
     vertical-align: middle;
 }
 
-/* Estilo da Minijanela (Modal) Centralizada */
 #modal-overlay {
     position: fixed;
     top: 0;
